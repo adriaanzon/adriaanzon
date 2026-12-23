@@ -31,3 +31,4 @@ Keep in mind the following guidelines when working on Laravel projects:
 
 - Store specs created with the `/mattpocock-skills:to-spec` skill in the `specs` superpowers subdirectory too.
 - Not all my projects have a CONTEXT.md, do not hunt for it when it's not at the project root.
+- During `/grilling` sessions, number questions continuously across rounds, so every Q-number refers to exactly one question.
