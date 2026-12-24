@@ -3,4 +3,4 @@
 echo "=== $CHEZMOI_SOURCE_FILE ==="
 
 # Python provider
-uv pip install --system --upgrade --break-system-packages pynvim
+uv tool install --upgrade pynvim
